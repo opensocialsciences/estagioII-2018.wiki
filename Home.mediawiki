@@ -67,13 +67,6 @@ A disciplina tem como objetivo proporcionar formação teórica e experiência r
 *Unidade IV: Relação professor-aluno e fundamentos didático-pedagógicos.
 
 
-==Campos Estágio==
-
-Há dois caminhos possíveis.
-*Alguns estundantes, por razões diversas, irão desenvolver estágios individuais em algumas escolas.
-*Formação de grupos de trabalho para atuar junto a professores/escolas específicas.
-
-
 ==Experiência e Protótipo 1.18: o estágio supervisionado como um laboratório de ensino e aprendizagem==
 
 Nas edições anteriores em que ministrei a disciplina de estágio supervisionado fomos experienciando diferentes modos de organização e realização da disciplina. As disciplinas do estágio tem o desafio de combinar a formação teórica à prática, articulando essas dimensões de forma simétrica e imanente em todas as atividades realizadas.
@@ -121,13 +114,11 @@ Reflexões sobre produção de conhecimento e saberes docentes:
 *Relatório terá duas dimensões: (1) Pública: análises, projeto, reflexões => pode ser compartilhado; (2) Privada = Elaboração de um "diário de campo": será um anexo com relatos mais experiênciais, lidará com reflexões e informações sensíveis.
 *Seminário Temático: cada grupo deve escolher um seminário. Enviar com dois dias de antecedência para a lista da disciplina uma sintese do texto e 3 questões para o debate. Para o dia do seminário o grupo deve também selecionar materiais empíricos que ajudem na discussão em sala.
 
-
 '''Recursos Disponíveis'''
 *Kit multimídia para pesquisa de campo composto de: 1 camera fotografia, 1 gravador de audio, 1 smartphone; 1 camera de video.
 *Site para publicação e documentação coletiva.
 
-
-==Cartografias e construção do Projeto e Relatório de Estágio==
+===Cartografias e construção do Projeto e Relatório de Estágio===
 
 
 As cartografias são compostas pelos estudos de campo. Vamos realizar 4 mapeamentos para a coleta, organização e produção do Projeto de Estágio. Os mapeamentos irão compor o Projeto de Estágio e o relatório final.  Cada mapeamento é composto por um pequeno texto descritivo 
@@ -207,9 +198,21 @@ Documentar:
 *Aprender a conhecer: mapas de aprendizagem, difusão e replicabilidade
 *Avaliação: produto X processo
  
-Leituras:
-*XXXXX
-*XXXXX
+'''Leituras'''
+
+DUARTE, Newton. Concepções afirmativas e negativas sobre o ato de ensinar. Cadernos CEDES, vol.19, n.44, Campinas, Abril, 1998. Disponivel em: http://ref.scielo.org/q6cz8m
+
+LAFUENTE, Antonio & GÓMEZ, David & FREIRE, Juan. A arte de documentar. Disponível em: http://www.academia.edu/33809850/El_arte_de_documentar 
+
+LAFUENTE, Antonio et alli (equipe docART). Manual docART. 
+
+LELIS, Isabel Alice. Do Ensino de conteúdos aos saberes do professor: mudança de idioma pedagógico. Educação & Sociedade, ano XXII, no 74, Abril/2001. Link: http://www.scielo.br/scielo.php?script=sci_arttext&pid=S0101-73302001000100004&lng=en&nrm=iso&tlng=pt
+Leitura complementar:
+
+PERRENOUD, Philippe. Formas professores em contextos sociais em mudança: prática reflexiva e participação crítica. Revista Brasileira de Educação, Set/out/nov/dez, n.12, 1999. Disponível em: http://anped.tempsite.ws/novo_portal/rbe/rbedigital/RBDE12/RBDE12_03_PHILIPPE_PERRENOUD.pdf
+
+TARDIF, Maurice. Saberes Profissionais dos professores e conhecimentos universitários. Revista Brasileira de Educação, n.13, 2000, pp.5-24. Disponível em: http://educa.fcc.org.br/pdf/rbedu/n13/n13a02.pdf
+
 
 Semana Calourada – atividades 16:00hs às 20:00hs
 
